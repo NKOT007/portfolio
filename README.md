@@ -1,3 +1,5 @@
 # Portfolio
 
-Portfolio d'Emma NKOT Ted Didier. HTML et CSS. Ouvrir `index.html`, ou envoyer les fichiers sur un hébergeur.
+Portfolio d'Emma NKOT Ted Didier : HTML, CSS et JavaScript, sans bibliothèque.
+
+En ligne : https://nkot007.github.io/portfolio/

@@ -1,26 +1,51 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Emma NKOT Ted Didier · Portfolio</title>
-<meta name="description" content="Portfolio d'Emma NKOT Ted Didier, étudiant en Master 1, développement web.">
+<meta name="description" content="Portfolio d'Emma NKOT Ted Didier : développement web, création audiovisuelle et bureautique.">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body>
-<header><nav><b>Emma NKOT</b><div><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></div></nav></header>
+<link rel="stylesheet" href="style.css?v=2"></head><body>
+<div id="barre"></div>
+<header><nav><b>Emma NKOT</b><div><a href="#moi">Moi</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></div></nav></header>
 <main>
-<section class="hero"><img class="photo" src="photo.jpg" alt="Photo d'Emma NKOT Ted Didier" width="160" height="160"><h1>Emma NKOT Ted Didier<br><em>Développement web</em></h1>
-<p>Étudiant en Master 1 Génie Informatique des Systèmes Audiovisuels et Logistique (ESTLC, Université d'Ebolowa). Je recherche un stage académique de 3 à 6 mois à Douala ou Yaoundé.</p>
-<a class="btn" href="#projets">Voir mes projets</a> <a class="btn clair" href="https://github.com/NKOT007" target="_blank" rel="noopener">Mon GitHub</a></section>
-<h2 id="projets">Projets</h2><div class="grille"><article><h3>ESTLC-shop</h3><p>Place de marché entre étudiants : annonces avec photo, recherche et contact direct du vendeur sur WhatsApp. Projet personnel, non officiel.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></div><div class="liens"><a href="https://github.com/NKOT007/estlc-shop" target="_blank" rel="noopener">Voir le code</a></div></article><article><h3>Mini-marché en ligne</h3><p>Catalogue, panier, commandes, suivi des stocks et espace de gestion. Paiement au retrait.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></div><div class="liens"><a href="https://github.com/NKOT007/mini-marche" target="_blank" rel="noopener">Voir le code</a></div></article><article><h3>Inscriptou</h3><p>Plateforme d’inscription : le candidat postule en ligne, puis l’administrateur accepte la demande.</p><div class="tags"><span>Inscription en ligne</span><span>Administration</span></div><div class="liens"><a href="http://inscriptou.ganu0444.odns.fr/" target="_blank" rel="noopener">Visiter le site</a></div></article></div>
-<h2 id="parcours">Parcours</h2>
+<section class="hero"><canvas id="bulles" aria-hidden="true"></canvas><div class="devant">
+<img class="photo" src="photo.jpg" alt="Photo d'Emma NKOT Ted Didier" width="170" height="170">
+<p class="salut">Bonjour, je suis</p><h1>Emma NKOT Ted Didier</h1>
+<p class="role"><span id="tape">Développeur web</span><i></i></p>
+<p>Étudiant en Master 1 à l'ESTLC, je construis des sites utiles et je crée des visuels qui attirent l'œil.</p>
+<a class="btn" href="#projets">Voir mes projets</a> <a class="btn clair" href="#contact">Me contacter</a></div></section>
+<div class="defile" aria-hidden="true"><div><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>Python</span><span>Git</span><span>Word</span><span>Excel</span><span>PowerPoint</span><span>Photoshop</span><span>Premiere Pro</span><span>Canva</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>Python</span><span>Git</span><span>Word</span><span>Excel</span><span>PowerPoint</span><span>Photoshop</span><span>Premiere Pro</span><span>Canva</span></div></div>
+
+<h2 id="moi" class="reveal">Qui suis-je ?</h2>
+<div class="moi"><article class="carte reveal">
+<p>Je suis étudiant à Yaoundé en <b>Génie Informatique des Systèmes Audiovisuels et Logistique</b>. Avant cette spécialité, j'ai suivi un tronc commun en gestion des transports, logistique et commerce.</p>
+<p>Ma force, c'est le <b>double profil</b> : je sais développer une application web et aussi préparer son affiche ou sa vidéo de présentation. Sur le terrain, j'ai découvert l'installation technique chez Canal+ et la recherche informatique chez Betalab.</p>
+<p>En dehors des écrans : le football pour l'esprit d'équipe, la lecture tech et les jeux vidéo.</p></article>
+<div class="chiffres reveal"><div><b data-n="2">2</b>stages réalisés</div><div><b data-n="7">7</b>projets présentés</div><div><b data-n="3">3</b>langues pratiquées</div></div></div>
+<div class="grille petit">
+<article class="carte reveal"><h3>Qualités</h3><p>Rigueur, autonomie, apprentissage rapide, esprit d'équipe, adaptabilité.</p></article>
+<article class="carte reveal"><h3>Langues</h3><p>Français courant, anglais intermédiaire, espagnol (notions).</p></article>
+<article class="carte reveal"><h3>Disponibilité</h3><p>Stage académique de 3 à 6 mois, à Yaoundé ou Douala.</p></article></div>
+
+<h2 id="competences" class="reveal">Compétences</h2><div class="grille"><article class="carte tilt reveal"><h3>Développement web</h3><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>WordPress</span><span>Intégration responsive</span></div></article><article class="carte tilt reveal"><h3>Données et programmation</h3><div class="tags"><span>MySQL</span><span>SQL</span><span>Python</span><span>C</span><span>Merise / UML</span></div></article><article class="carte tilt reveal"><h3>Bureautique</h3><div class="tags"><span>Microsoft Word</span><span>Microsoft Excel</span><span>Microsoft PowerPoint</span><span>Saisie de données</span><span>Rédaction de documents</span></div></article><article class="carte tilt reveal"><h3>Audiovisuel et design</h3><div class="tags"><span>Premiere Pro</span><span>Audition</span><span>InShot</span><span>Photoshop</span><span>Illustrator</span><span>Canva</span></div></article><article class="carte tilt reveal"><h3>Organisation et projet</h3><div class="tags"><span>Diagramme de Gantt</span><span>Cahier des charges</span><span>Documentation technique</span><span>Gestion administrative</span></div></article><article class="carte tilt reveal"><h3>Technique et terrain</h3><div class="tags"><span>Installation d’équipements</span><span>Diagnostic de premier niveau</span><span>Accompagnement des utilisateurs</span><span>Service client</span></div></article><article class="carte tilt reveal"><h3>Logistique et commerce</h3><div class="tags"><span>Formation en transport</span><span>Formation en logistique</span><span>Formation en commerce</span><span>Gestion des stocks (projet web)</span></div></article><article class="carte tilt reveal"><h3>Outils</h3><div class="tags"><span>Git</span><span>GitHub</span><span>Git Bash</span><span>VS Code</span></div></article></div>
+
+<h2 id="projets" class="reveal">Projets</h2>
+<div class="filtres"><button class="actif" data-f="tous">Tous</button><button data-f="web">Web</button><button data-f="crea">Création</button></div>
+<div class="grille"><article class="carte tilt reveal" data-cat="web"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-1.5 12h-13zM9 8V6a3 3 0 016 0v2"/></svg></div><small>2026</small><h3>ESTLC-shop</h3><p>Place de marché entre étudiants : annonces avec photo, recherche et contact direct du vendeur sur WhatsApp. Projet personnel, non officiel.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>CSS</span></div><a class="voir" href="https://github.com/NKOT007/estlc-shop" target="_blank" rel="noopener">Voir le code →</a></article><article class="carte tilt reveal" data-cat="web"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l3 12h11l2-8H6"/></svg></div><small>Application web</small><h3>Mini-marché en ligne</h3><p>Catalogue, panier, commandes, suivi des stocks et espace de gestion.</p><div class="tags"><span>PHP</span><span>MySQL</span></div><a class="voir" href="https://github.com/NKOT007/mini-marche" target="_blank" rel="noopener">Voir le code →</a></article><article class="carte tilt reveal" data-cat="web"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg></div><small>Site en ligne</small><h3>Inscriptou</h3><p>Plateforme d’inscription : le candidat postule en ligne, puis l’administrateur accepte la demande.</p><div class="tags"><span>Inscription</span><span>Administration</span></div><a class="voir" href="http://inscriptou.ganu0444.odns.fr/" target="_blank" rel="noopener">Visiter le site →</a></article><article class="carte tilt reveal" data-cat="web"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-1.5 12h-13zM9 8V6a3 3 0 016 0v2"/></svg></div><small>2026</small><h3>Tedy’s E-shop</h3><p>Boutique vitrine : rayons, panier, facture en PDF et QR code vers WhatsApp.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="voir" href="https://github.com/NKOT007/Nkot-e-shop" target="_blank" rel="noopener">Voir le code →</a></article><article class="carte tilt reveal" data-cat="web"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div><small>2025</small><h3>Prototype e-commerce Betalab</h3><p>Prototype réalisé en stage : développement, tests et documentation.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span></div></article><article class="carte tilt reveal" data-cat="crea"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></div><small>2025</small><h3>Spots publicitaires</h3><p>Scénarisation, montage, mixage et habillage de vidéos promotionnelles fictives.</p><div class="tags"><span>Premiere Pro</span><span>Audition</span></div></article><article class="carte tilt reveal" data-cat="crea"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/></svg></div><small>2025</small><h3>Identités visuelles</h3><p>Affiches événementielles et supports de communication pour des associations étudiantes.</p><div class="tags"><span>Photoshop</span><span>Illustrator</span><span>Canva</span></div></article></div>
+
+<h2 id="parcours" class="reveal">Parcours</h2>
 <ul class="parcours">
-<li><b>2026 – 2027</b> Master 1, Génie Informatique des Systèmes Audiovisuels et Logistique</li>
-<li><b>Février – mars 2025</b> Stagiaire développeur web et recherche, Betalab (Yaoundé) : prototype e-commerce, tests et documentation</li>
-<li><b>Juillet – septembre 2023</b> Stagiaire assistant technique, Canal+ (Ambam)</li>
-<li><b>2023</b> Baccalauréat série A4 Espagnol</li></ul>
-<h2 id="competences">Compétences</h2>
+<li class="reveal"><b>2026 – 2027</b>Master 1, Génie Informatique des Systèmes Audiovisuels et Logistique (ESTLC)</li>
+<li class="reveal"><b>Février – mars 2025</b>Stagiaire développeur web et recherche, Betalab (Yaoundé)</li>
+<li class="reveal"><b>2025</b>Certification en gestion de projet</li>
+<li class="reveal"><b>Juillet – septembre 2023</b>Stagiaire assistant technique, Canal+ (Ambam)</li>
+<li class="reveal"><b>2023</b>Baccalauréat série A4 Espagnol</li></ul>
+
+<h2 id="contact" class="reveal">Contactez-moi</h2>
 <div class="grille">
-<article><h3>Web</h3><p>HTML, CSS, JavaScript, PHP, WordPress</p></article>
-<article><h3>Données et programmation</h3><p>MySQL, SQL, Python, C</p></article>
-<article><h3>Création</h3><p>Premiere Pro, Audition, Photoshop, Illustrator, Canva</p></article></div>
-<h2 id="contact">Contact</h2>
-<p class="contact">Une offre de stage ou un projet ? <a href="mailto:emmankotteddidier@gmail.com">emmankotteddidier@gmail.com</a></p>
-</main><footer>Emma NKOT Ted Didier · Yaoundé, Cameroun</footer></body></html>
+<a class="carte tilt reveal lien" href="https://wa.me/237640942912?text=Bonjour%20Emma%2C%20j%27ai%20vu%20votre%20portfolio." target="_blank" rel="noopener"><h3>WhatsApp</h3><p>+237 640 942 912</p></a>
+<a class="carte tilt reveal lien" href="mailto:emmankotteddidier@gmail.com"><h3>E-mail</h3><p>emmankotteddidier@gmail.com</p></a>
+<a class="carte tilt reveal lien" href="https://github.com/NKOT007" target="_blank" rel="noopener"><h3>GitHub</h3><p>github.com/NKOT007</p></a></div>
+</main>
+<footer>Emma NKOT Ted Didier · Yaoundé, Cameroun</footer>
+<a id="wa" href="https://wa.me/237640942912" target="_blank" rel="noopener">WhatsApp</a>
+<script src="script.js?v=2"></script></body></html>
