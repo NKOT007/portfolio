@@ -73,3 +73,11 @@ function dessiner() {
   if (!calme) requestAnimationFrame(dessiner);
 }
 addEventListener('resize', taille); taille(); dessiner();
+
+// formulaire : prépare le message WhatsApp
+document.getElementById('msg').onsubmit = e => {
+  e.preventDefault();
+  const f = e.target;
+  const texte = `Bonjour Emma, je suis ${f.nom.value}. ${f.texte.value}`;
+  window.open('https://wa.me/237640942912?text=' + encodeURIComponent(texte), '_blank', 'noopener');
+};

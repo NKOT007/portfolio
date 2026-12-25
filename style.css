@@ -29,3 +29,6 @@ footer{background:#14231d;color:#cde;text-align:center;padding:30px 20px 80px;ma
 @keyframes clignote{50%{opacity:0}}@keyframes defile{to{transform:translateX(-50%)}}@keyframes pouls{0%{box-shadow:0 0 0 0 #1fa85599}100%{box-shadow:0 0 0 16px #1fa85500}}
 @media(max-width:700px){.moi{grid-template-columns:1fr}nav{justify-content:center}nav div{gap:10px;font-size:.84rem;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.btn.or{background:#ffb020;border-color:#ffb020;color:#14231d;font-size:.92rem}
+.em{float:right;font-size:1.8rem;margin-left:10px}
+#msg{margin-top:20px;gap:12px}#msg label{display:flex;flex-direction:column;font-weight:600}#msg input,#msg textarea{font:inherit;padding:11px;border:1px solid #cfdcd6;border-radius:12px}#msg button{align-self:flex-start;cursor:pointer;font:inherit;font-weight:600}
