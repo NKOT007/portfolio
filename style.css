@@ -32,3 +32,4 @@ footer{background:#14231d;color:#cde;text-align:center;padding:30px 20px 80px;ma
 .btn.or{background:#ffb020;border-color:#ffb020;color:#14231d;font-size:.92rem}
 .em{float:right;margin-left:12px;width:46px;height:46px;border-radius:12px;background:#dff3ea;color:#0f7a55;display:flex;align-items:center;justify-content:center}.em svg{width:26px;height:26px}
 #msg{margin-top:20px;gap:12px}#msg label{display:flex;flex-direction:column;font-weight:600}#msg input,#msg textarea{font:inherit;padding:11px;border:1px solid #cfdcd6;border-radius:12px}#msg button{align-self:flex-start;cursor:pointer;font:inherit;font-weight:600}
+.flyers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}.flyers figure{margin:0;padding:8px}.flyers img{width:100%;height:auto;display:block;border-radius:12px}.flyers figcaption{font-weight:600;text-align:center;padding-top:8px}.note{text-align:center;margin-top:-6px}
